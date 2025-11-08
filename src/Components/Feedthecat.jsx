@@ -1,0 +1,76 @@
+import React from "react";
+
+export default function FeedTheCat() {
+  return (
+    <div className="px-20 bg-[#eaf1fe] ">
+    <section
+      className="relative flex flex-col md:flex-row items-center justify-end min-h-screen bg-cover bg-center px-6 mb-20"
+      style={{
+        backgroundImage:
+          "url('https://static.wixstatic.com/media/c837a6_d40725700ad144069e742bf8cab2fcf7~mv2.jpg/v1/fill/w_1225,h_850,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/c837a6_d40725700ad144069e742bf8cab2fcf7~mv2.jpg')",
+      }}
+    >
+      {/* White container */}
+      <div className="bg-white rounded-3xl shadow-2xl flex flex-col md:flex-row items-center gap-5 p-5 m-4 max-w-3xl w-full md:w-auto animate-slide-right">
+
+        {/* Left content */}
+        <div className="flex flex-col gap-4 text-center md:text-left max-w-md">
+          {/* App Icon and Title */}
+          <div className="flex items-center justify-center md:justify-start gap-4">
+            <img
+              src="https://static.wixstatic.com/media/c837a6_8d72517e367744fcaa97095da5cc7469~mv2.jpg/v1/crop/x_2281,y_318,w_1050,h_1046/fill/w_152,h_152,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/shutterstock_1712585089.jpg"
+              alt="Feed the Cat Icon"
+              className="w-24 h-24 rounded-2xl p-2 border border-gray-300 shadow-md rounded-4xl"
+            />
+            <div>
+              <h2 className="text-2xl font-bold text-black">Feed the Cat</h2>
+              <p className="text-black text-sm">Casual</p>
+            </div>
+          </div>
+
+          {/* Description */}
+          <p className="text-black text-lg leading-relaxed">
+            I'm a paragraph. Click here to add your own text and edit me. I’m a
+            great place for you to tell a story and let your users know a little
+            more about you.
+          </p>
+
+          {/* Store buttons */}
+          <div className="flex justify-center md:justify-start gap-4 mt-2">
+            <img
+              src="https://static.wixstatic.com/media/3e41b8_a0bf062897f64090b91f438ce6bf69ba~mv2.png/v1/fill/w_202,h_60,al_c,lg_1,q_85,enc_avif,quality_auto/apple.png"
+              alt="App Store"
+              className="h-12 cursor-pointer hover:scale-105 transition"
+            />
+            <img
+              src="https://static.wixstatic.com/media/3e41b8_c7dfb607579c44039e9f8c2610f15d3d~mv2.png/v1/fill/w_202,h_60,al_c,lg_1,q_85,enc_avif,quality_auto/Google.png"
+              alt="Google Play"
+              className="h-12 cursor-pointer hover:scale-105 transition"
+            />
+          </div>
+        </div>
+
+        {/* Phone mockup */}
+        <div className="md:w-1/2 flex justify-center relative">
+          <div className="relative">
+            {/* Phone frame */}
+            <img
+              src="https://static.wixstatic.com/media/c837a6_db2b0bc048914b73b57cdb0bcc3e6418~mv2.png/v1/fill/w_372,h_744,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/shutterstock_1491815687.png"
+              alt="Phone frame"
+              className="w-60 md:w-72"
+            />
+
+            {/* image inside the phone */}
+            <img
+              src="https://static.wixstatic.com/media/c837a6_0d9fd3c0e3a8466781337085ebc8ecec~mv2.jpg/v1/fill/w_334,h_712,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/Feed%20the%20Cat.jpg"
+              alt="Feed the cat image"
+              className="absolute top-[2%] left-[5%] w-[90%] h-[96%] object-cover rounded-2xl"
+            />
+          </div>
+        </div>
+
+      </div>
+    </section>
+    </div>
+  );
+}
